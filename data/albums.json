@@ -1,0 +1,36 @@
+{
+  "albums": [
+    {
+      "id": 2,
+      "artist": "Steely Dan",
+      "title": "Aja",
+      "year": 1977,
+      "genre": "Jazz Rock",
+      "tracks": 7
+    },
+    {
+      "id": 3,
+      "artist": "Miles Davis",
+      "title": "Kind of Blue",
+      "year": 1959,
+      "genre": "Jazz",
+      "tracks": 5
+    },
+    {
+      "id": 4,
+      "artist": "Pink Floyd",
+      "title": "The Wall",
+      "year": 1979,
+      "genre": "Progressive Rock",
+      "tracks": 26
+    },
+    {
+      "id": 5,
+      "artist": "Solomon",
+      "title": "The Wisdom",
+      "year": 2024,
+      "genre": "Rock",
+      "tracks": 8
+    }
+  ]
+}

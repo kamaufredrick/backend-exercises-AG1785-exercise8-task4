@@ -1,0 +1,16 @@
+[
+  {
+    "artist": "Radiohead",
+    "title": "OK Computer",
+    "year": 1997,
+    "genre": "Rock",
+    "tracks": 12
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "Discovery",
+    "year": 2001,
+    "genre": "Electronic",
+    "tracks": 14
+  }
+]
